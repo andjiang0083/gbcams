@@ -1,0 +1,28 @@
+# gbcams-public — M5Burner 发布清单（发布前由 tools/check_merged.py 校验固件结构）
+# 修改版本时同步改这里；bin 必须是真 merged（bootloader + 分区表 + app）。
+project: gbcams-public
+platform_entries:
+  - name: GBCAMS Receiver (M5Cardputer)
+    device: Cardputer
+    category: Camera & Vision
+    version: "0.8.9"
+    bin: release/cardputer/firmware.factory.bin
+    cover: releases/cover-1280x720-gbcams-receiver-m5cardputer-cardputer.png
+    project_link: ""
+    readback: 2026-10-16 PUBLISHED vid=2110733056999772161（P1-5 信道协商，真机验证）; 本地源码/产物仍 v0.8.8，下版构建须含 P1-5
+  - name: GBCAMS Sender ESP-NOW (UnitCamS3-5MP)
+    device: TimerCam
+    category: Camera & Vision
+    version: "0.1.1"
+    bin: release/cams3/firmware.factory.bin
+    cover: releases/cover-1280x720-gbcams-sender-esp-now-unitcams3-5mp-timercam.png
+    project_link: ""
+    readback: 2026-10-16 PUBLISHED vid=2110733352287162370（P1-5 信道协商，真机验证）; 本地源码/产物仍 v0.0.9，下版构建须含 P1-5
+  - name: GBCAMS Sender AP-HTTP (UnitCamS3-5MP)
+    device: TimerCam
+    category: Camera & Vision
+    version: "0.0.1"
+    bin: release/cams3-wifi/firmware.factory.bin
+    cover: releases/cover-1280x720-gbcams-sender-ap-http-unitcams3-5mp-timercam.png
+    project_link: ""
+    readback: 2026-10-06 PUBLISHED vid=2105333477731082243
